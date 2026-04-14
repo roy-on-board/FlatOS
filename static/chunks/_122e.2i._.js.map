@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ADMIN/Documents/flatos/app/page.tsx"],"sourcesContent":["'use client'\nimport { useEffect } from 'react'\nimport { useRouter } from 'next/navigation'\nimport { useAuth } from '@/context/AuthContext'\n\nexport default function Home() {\n  const { user, loading } = useAuth()\n  const router = useRouter()\n  useEffect(() => {\n    if (loading) return\n    if (user) router.replace('/dashboard')\n    else router.replace('/login')\n  }, [user, loading, router])\n  return <div className=\"flex items-center justify-center h-screen\"><div className=\"w-6 h-6 border-2 border-violet-500 border-t-transparent rounded-full animate-spin\" /></div>\n}\n"],"names":["Home","user","loading","router","replace","className"],"mappings":";;;;;AACA;AACA;AACA;;;AAHA;;;;AAKe,SAASA;;IACtB,MAAM,EAAEC,IAAI,EAAEC,OAAO,EAAE,GAAG,IAAA,qIAAO;IACjC,MAAMC,SAAS,IAAA,kJAAS;IACxB,IAAA,0KAAS;0BAAC;YACR,IAAID,SAAS;YACb,IAAID,MAAME,OAAOC,OAAO,CAAC;iBACpBD,OAAOC,OAAO,CAAC;QACtB;yBAAG;QAACH;QAAMC;QAASC;KAAO;IAC1B,qBAAO,6LAAC;QAAIE,WAAU;kBAA4C,cAAA,6LAAC;YAAIA,WAAU;;;;;;;;;;;AACnF;GATwBL;;QACI,qIAAO;QAClB,kJAAS;;;KAFFA"}},
+    {"offset": {"line": 63, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ADMIN/Documents/flatos/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":["module","exports"],"mappings":"AAAAA,OAAOC,OAAO","ignoreList":[0]}}]
+}
